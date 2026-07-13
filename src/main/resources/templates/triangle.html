@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>三角形判定アプリ</title>
+</head>
+<body>
+
+<h1>三角形判定アプリ</h1>
+
+<form action="/triangle/judge" method="post">
+
+    <p>
+        辺1：
+        <input type="number" name="side1" min="1" max="99" th:value="${side1}">
+    </p>
+
+    <p>
+        辺2：
+        <input type="number" name="side2" min="1" max="99" th:value="${side2}">
+    </p>
+
+    <p>
+        辺3：
+        <input type="number" name="side3" min="1" max="99" th:value="${side3}">
+    </p>
+
+    <button type="submit">判定する</button>
+
+</form>
+
+<hr>
+
+<h2>判定結果</h2>
+
+<p th:if="${result}" th:text="${result}"></p>
+
+</body>
+</html>

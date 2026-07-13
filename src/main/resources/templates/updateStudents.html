@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>受講生編集</title>
+</head>
+<body>
+
+<h1>受講生編集</h1>
+
+ID:
+<input type="text"
+       th:value="${student.id}"
+       readonly>
+
+<br><br>
+
+名前:
+<input type="text"
+       th:value="${student.name}">
+
+<br><br>
+
+メール:
+<input type="text"
+       th:value="${student.email}">
+
+</body>
+</html>
